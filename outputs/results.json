@@ -1,0 +1,132 @@
+{
+ "horizon_h": 3,
+ "threshold": 25.0,
+ "split": {
+  "train": [
+   2020,
+   2021
+  ],
+  "val": [
+   2022
+  ],
+  "test": [
+   2023,
+   2024
+  ]
+ },
+ "seeds": 3,
+ "summary": [
+  {
+   "subset": "test 2023 only",
+   "model": "Logistic regression (+weather)",
+   "precision": 0.663,
+   "recall": 0.67,
+   "f1": 0.667,
+   "pr_auc": 0.705,
+   "tp": 7406.0,
+   "fp": 3760.0,
+   "fn": 3644.0,
+   "tn": 183775.0,
+   "f1_sd": NaN,
+   "pr_auc_sd": NaN
+  },
+  {
+   "subset": "test 2023 only",
+   "model": "MLP (+weather)",
+   "precision": 0.666,
+   "recall": 0.717,
+   "f1": 0.69,
+   "pr_auc": 0.762,
+   "tp": 7917.667,
+   "fp": 3983.333,
+   "fn": 3132.333,
+   "tn": 183551.667,
+   "f1_sd": 0.003,
+   "pr_auc_sd": 0.002
+  },
+  {
+   "subset": "test 2023 only",
+   "model": "MLP (PM2.5 only)",
+   "precision": 0.655,
+   "recall": 0.722,
+   "f1": 0.687,
+   "pr_auc": 0.761,
+   "tp": 7973.667,
+   "fp": 4197.667,
+   "fn": 3076.333,
+   "tn": 183337.333,
+   "f1_sd": 0.002,
+   "pr_auc_sd": 0.003
+  },
+  {
+   "subset": "test 2023 only",
+   "model": "Persistence",
+   "precision": 0.684,
+   "recall": 0.683,
+   "f1": 0.684,
+   "pr_auc": 0.723,
+   "tp": 7547.0,
+   "fp": 3484.0,
+   "fn": 3503.0,
+   "tn": 184051.0,
+   "f1_sd": NaN,
+   "pr_auc_sd": NaN
+  },
+  {
+   "subset": "test 2023-2024",
+   "model": "Logistic regression (+weather)",
+   "precision": 0.612,
+   "recall": 0.602,
+   "f1": 0.607,
+   "pr_auc": 0.632,
+   "tp": 9365.0,
+   "fp": 5940.0,
+   "fn": 6179.0,
+   "tn": 367969.0,
+   "f1_sd": NaN,
+   "pr_auc_sd": NaN
+  },
+  {
+   "subset": "test 2023-2024",
+   "model": "MLP (+weather)",
+   "precision": 0.612,
+   "recall": 0.655,
+   "f1": 0.632,
+   "pr_auc": 0.694,
+   "tp": 10176.667,
+   "fp": 6462.0,
+   "fn": 5367.333,
+   "tn": 367447.0,
+   "f1_sd": 0.003,
+   "pr_auc_sd": 0.002
+  },
+  {
+   "subset": "test 2023-2024",
+   "model": "MLP (PM2.5 only)",
+   "precision": 0.607,
+   "recall": 0.655,
+   "f1": 0.63,
+   "pr_auc": 0.693,
+   "tp": 10185.667,
+   "fp": 6607.667,
+   "fn": 5358.333,
+   "tn": 367301.333,
+   "f1_sd": 0.002,
+   "pr_auc_sd": 0.004
+  },
+  {
+   "subset": "test 2023-2024",
+   "model": "Persistence",
+   "precision": 0.621,
+   "recall": 0.619,
+   "f1": 0.62,
+   "pr_auc": 0.64,
+   "tp": 9627.0,
+   "fp": 5876.0,
+   "fn": 5917.0,
+   "tn": 368033.0,
+   "f1_sd": NaN,
+   "pr_auc_sd": NaN
+  }
+ ]
+}

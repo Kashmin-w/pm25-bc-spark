@@ -1,0 +1,8 @@
+check,value,share_of_rows_%
+rows (all years),3004898,
+stations,73,
+first timestamp,2020-01-01 01:00,
+last timestamp,2025-01-01 00:00,
+missing PM2.5 value,170215,5.66
+negative PM2.5 value,3,0.0
+duplicate station-hour rows,112995,3.76

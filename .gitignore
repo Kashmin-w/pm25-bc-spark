@@ -1,0 +1,7 @@
+data/
+data_fake/
+outputs/features.parquet/
+outputs/features.parquet
+__pycache__/
+.venv/
+spark-warehouse/

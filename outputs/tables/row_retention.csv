@@ -1,0 +1,4 @@
+stage,rows,share_of_grid_%
+clean PM2.5 station-hours,1171330,94.9
+complete hourly grid (kept stations),1234885,100.0
+rows usable for modelling,945244,76.5

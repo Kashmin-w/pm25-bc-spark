@@ -1,0 +1,9 @@
+pyspark>=3.5
+pyarrow
+pandas
+numpy
+scikit-learn
+matplotlib
+torch
+jupytext
+jupyter
