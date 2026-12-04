@@ -22,7 +22,7 @@ window functions (lag, lead, rolling mean and max, last-known-value fill), explo
 
 ## Setup (Windows)
 
-1. Install **Java 17** (for example Temurin 17) and **Python 3.10 to 3.12**. Check with `java -version` and `python --version`.
+1. Install **Java 21** (for example Temurin 21) and **Python 3.10 to 3.12**. Check with `java -version` and `python --version`.
 2. Put the data in this folder so it looks like this (copy your yearly folders; only the five files below are used):
    ```
    data\2020\PM25.csv, TEMP_MEAN.csv, HUMIDITY.csv, WSPD_SCLR.csv, WDIR_VECT.csv
