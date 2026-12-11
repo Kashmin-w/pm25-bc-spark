@@ -1,7 +1,7 @@
 # Predicting high PM2.5 in British Columbia with PySpark and PyTorch
 
 Big Data Analytics term project, Deliverable 2. Fairleigh Dickinson University, Vancouver.
-Team: Dushyant Sabharwal (2142588), Kashmin Wijayasekara (2177200).
+Team: Kashmin Wijayasekara, Dushyant Sabharwal.
 
 **Question.** Using the BC Air Quality verified hourly data (2020 to 2024), can we predict whether PM2.5
 will be at or above 25 µg/m³ three hours from now, and do we do better than just assuming "same as now" (persistence)?
