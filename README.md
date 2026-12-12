@@ -48,11 +48,32 @@ or one at a time (`python 01_data_prep_spark.py`, then 02, then 03). Notebook ve
 Low on memory? Set `SPARK_DRIVER_MEMORY=3g` before running. To test quickly on less data: `PM25_YEARS=2022,2023,2024` (then adjust the split in `config.py`).
 Spark prints a few harmless warnings on Windows (winutils, native-hadoop). If the Parquet write fails, the script falls back to pandas automatically.
 
-## Outputs (in `outputs/`)
+## Output files explained
 
-* `figures/fig1_eda.png`, `fig2_model_comparison.png`, `fig3_confusion.png`, `fig4_performance.png`
-* `tables/` : data quality, row retention, threshold balance, split summary, results summary, performance summary (CSV)
-* `results.json` : all metrics in one file
+### Tables (`outputs/tables/`)
+
+| File | What it shows |
+|---|---|
+| `data_quality.csv` | Raw PM2.5 row and station counts, date range, missing and negative readings, and duplicate station-hours. |
+| `row_retention.csv` | Clean station-hours, the complete hourly grid and usable feature rows, each as a share of the grid (Table 1). |
+| `threshold_balance.csv` | Percentage of clean station-hours each year at or above 10, 15, 25 and 35 µg/m³. |
+| `high_share_by_region_year.csv` | Percentage of modelling rows with high PM2.5 and the number of stations in each region and year. |
+| `split_summary.csv` | Years, row counts and percentage of high targets in each split after dropping rows without a reading three hours ahead. |
+| `results_all_runs.csv` | Test metrics and confusion counts for each baseline and each MLP seed, for 2023 alone and 2023–2024 together. |
+| `results_summary.csv` | Use the `test 2023-2024` rows for Table 3. Each MLP row averages three seeds. |
+| `performance_all_runs.csv` | Elapsed seconds and output rows for each timed run, by engine and number of years. |
+| `performance_summary.csv` | Mean seconds for 1, 3 and 5 years (Table 4). Divide one-core Spark time by all-core Spark time to get the speed-up. |
+
+### Figures (`outputs/figures/`)
+
+| File | What it shows |
+|---|---|
+| `fig1_eda.png` | Monthly mean PM2.5 by year and the share of high hours in five regions. |
+| `fig2_model_comparison.png` | Precision–recall curves and bars comparing precision, recall and F1 on the 2023–2024 test set. |
+| `fig3_confusion.png` | Confusion matrices for persistence and the MLP with weather. |
+| `fig4_performance.png` | Run times and Spark speed-up (Figure 3 in the report). The pandas job skips the weather join. |
+
+`outputs/results.json` records the forecast horizon, threshold, split years, seed count and model summary.
 
 ## Notes and limits
 
